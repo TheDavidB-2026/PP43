@@ -1,0 +1,102 @@
+<!--სავარჯიშო 1-->
+<!--<!DOCTYPE html>-->
+<!--<html lang="ka">-->
+<!--<head>-->
+<!--  <meta charset="UTF-8">-->
+<!--  <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+<!--  <title>ხაჭაპური</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--  <header>-->
+<!--    <h1>ხაჭაპური</h1>-->
+<!--    <p>მომზადების დრო: <strong>დაახლოებით 1</strong> საათი | პორცია: <strong>4</strong></p>-->
+<!--  </header>-->
+
+<!--  <main>-->
+<!--    <section>-->
+<!--      <h2>ინგრედიენტები</h2>-->
+<!--      <ul>-->
+<!--        <li>პურის ფქვილი — 500 გ</li>-->
+<!--        <li>იმერული ყველი — 600 გ</li>-->
+<!--        <li>წყალი — 250 მლ</li>-->
+<!--        <li>საფუარი — 1 ჩაის კოვზი, მარილი და კარაქი</li>-->
+<!--      </ul>-->
+<!--    </section>-->
+
+<!--    <section>-->
+<!--      <h2>მომზადება</h2>-->
+<!--      <ol>-->
+<!--        <li>მოზილეთ რბილი საფუარიანი ცომი და დადგით ასაფუებლად დაახლოებით 30-40 წუთით.</li>-->
+<!--        <li>დაფშვენით ყველი და შეურიეთ ცოტაოდენი კვერცხი ან მარილი (საჭიროებისამებრ).</li>-->
+<!--        <li>გააბრტყელეთ ცომი, ჩადეთ ყველი, შეკარით, კვლავ ფრთხილად გააბრტყელეთ და გამოაცხვეთ ღუმელში ან ტაფაზე.</li>-->
+<!--      </ol>-->
+<!--    </section>-->
+
+<!--    <section>-->
+<!--      <h2>წყარო</h2>-->
+<!--      <p>-->
+<!--        მეტი კულინარიული რეცეპტი იხილეთ-->
+<!--        <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">აქ</a>.-->
+<!--      </p>-->
+<!--    </section>-->
+<!--  </main>-->
+
+<!--  <footer>-->
+<!--    <p>&copy; 2026 ჩემი რეცეპტების საიტი</p>-->
+<!--  </footer>-->
+<!--</body>-->
+<!--</html>-->
+
+<!--სავარჯიშო 2. style.css-ზე დამიწერა 404-->
+from pathlib import Path
+folder=Path("ex3_recipe_css")
+folder.mkdir(exist_ok=True)
+
+html_content ="""<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>იმერული ხაჭაპური</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>იმერული ხაჭაპური</h1>
+    <p class="meta">მომზადების დრო: <strong>დაახლოებით 1</strong> საათი | პორცია: <strong>4</strong></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>ინგრედიენტები</h2>
+      <ul>
+        <li>ფქვილი — 500 გრ</li>
+        <li>იმერული ყველი — 600 გრ</li>
+        <li>წყალი — 250 მლ</li>
+        <li>საფუარი — 1 ჩაის კოვზი</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>მომზადება</h2>
+      <ol>
+        <li>მოზილეთ რბილი საფუარიანი ცომი და დადგით ასაფუებლად დაახლოებით 30-40 წუთით.</li>
+        <li>დაფშვენით ყველი და შეურიეთ ცოტაოდენი კვერცხი ან მარილი (საჭიროებისამებრ).</li>
+        <li>გააბრტყელეთ ცომი, ჩადეთ ყველი, შეკარით, კვლავ ფრთხილად გააბრტყელეთ და გამოაცხვეთ ღუმელში ან ტაფაზე.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>წყარო</h2>
+      <p>
+        მეტი რეცეპტისთვის იხილეთ
+        <a href="https://georgianrecipes.net" target="_blank" rel="noopener noreferrer">Georgian Recipes</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ჩემი რეცეპტების საიტი</p>
+  </footer>
+</body>
+</html>
